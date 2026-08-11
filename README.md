@@ -1,3 +1,5 @@
+
+
 # zaynetro.com
 
 <https://zaynetro.com>
@@ -32,6 +34,7 @@ Need to run these commands once.
 ```sh
 mix phx.gen.release 
 mix phx.gen.secret
+mix assets.deploy                # minify + digest all assets for production
 fly secrets set SECRET_KEY_BASE=<output of mix phx.gen.secret>
 ```
 
